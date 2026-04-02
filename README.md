@@ -1,6 +1,6 @@
 # Selam, Ben Sedat Fidan! 👋
 
-Ankara Üniversitesi Nallıhan MYO'da **Bilgisayar Programcılığı 2. Sınıf** öğrencisiyim. Yazılım geliştirme süreçleri, nesne yönelimli programlama ve veritabanı yönetim sistemleri üzerine yoğunlaşıyorum.
+Ankara Üniversitesinde **Bilgisayar Programcılığı 2. Sınıf** öğrencisiyim. Yazılım geliştirme süreçleri, nesne yönelimli programlama ve veritabanı yönetim sistemleri üzerine yoğunlaşıyorum.
 
 ---
 
